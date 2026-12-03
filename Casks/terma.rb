@@ -7,25 +7,25 @@ cask "terma" do
     end
   end
 
-  version "0.3.2"
+  version "0.3.3"
 
   on_macos do
     on_arm do
-      sha256 "262f35eeb8eb56844c762cccece9012f99db4fc9c8f2c8037cd08399a88b6454"
+      sha256 "c2ec453285a4a28ff19febb2b4106470a44c1421c313b46e5b39119dc891f92c"
       url "https://github.com/miradorlabs/terma-cli/releases/download/v#{version}/terma_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f576f8b47b4bc0e30727db192c4006f939b22b77bfe6cf85a1d996a222ed137c"
+      sha256 "ffa24e62a113975d833c046fa8d0fd225fb8c11e5cbf9d5ac01e20d18c42db69"
       url "https://github.com/miradorlabs/terma-cli/releases/download/v#{version}/terma_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "00aa3184bdb019d743b0e6e01479d89ec9d5ca0c35c92c0959be66e40c537d37"
+      sha256 "ca4b8675b6f0eb7f5229c338517633d7b9630be0459581d85f4e41d50011203b"
       url "https://github.com/miradorlabs/terma-cli/releases/download/v#{version}/terma_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "eda57cfc711655431abc816a57786f6e716ad3c406dc0eef4a6610b9b227b0bb"
+      sha256 "ceb37ad6ff8ac9fddf1108216247350b96792e46d1db22bddb3a8a4aa5766c2f"
       url "https://github.com/miradorlabs/terma-cli/releases/download/v#{version}/terma_Linux_x86_64.tar.gz"
     end
   end
